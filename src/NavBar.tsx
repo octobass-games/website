@@ -1,6 +1,6 @@
 import React from "react";
 import { Link } from "react-router-dom";
-import logo from "./simple-octobass.svg";
+import logo from "./simple-octobass.png";
 
 const NavBar = () => (
   <div className="nav-bar">
