@@ -1,0 +1,16 @@
+.banner {
+    display: flex;
+    height: fit-content;
+    justify-content: center;
+    background-color: #ea6a8b;
+    padding: 10px;
+}
+
+.bannerImage {
+  width: 200px;
+}
+.bannerText {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}

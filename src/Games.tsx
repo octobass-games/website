@@ -1,10 +1,11 @@
 import React from "react";
 import NavBar from "./NavBar";
+import Banner from "./Banner";
 
 const Games = () => (
   <div className="App mini-games Page">
     <NavBar />
-    <hr />
+    <Banner />
     <div className="all-games">
       <iframe title="Isle of Hronn" frameBorder="0" src="https://itch.io/embed/4084864?border_width=0&amp;bg_color=00d0c3&amp;fg_color=ffffff&amp;link_color=bffdf9&amp;border_color=00b6aa" width="206" height="165"><a href="https://octobass.itch.io/isle-of-hronn">Isle of Hrönn by octobass, majicmoo, Odettica, Madmouseman, adamskipadamski</a></iframe>
       <iframe title="Don't Bug Me" frameBorder="0" src="https://itch.io/embed/1290857?border_width=0&amp;bg_color=d1668c&amp;fg_color=ffffff&amp;link_color=faf4f6&amp;border_color=b54a70" width="206" height="165"><a href="https://octobass.itch.io/dont-bug-me">Don't Bug Me! by octobass, adamskipadamski, Madmouseman, Odettica, majicmoo</a></iframe>

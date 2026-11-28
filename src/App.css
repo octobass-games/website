@@ -129,7 +129,6 @@ p {
 .mini-games {
   display: flex;
   flex-direction: column;
-  height: 100%;
   justify-content: center;
 }
 
@@ -246,23 +245,23 @@ body {
 }
 
 .logo {
-  background: url(octobass.svg);
-  width: 600px;
-  height: 400px;
+  background: url(octobass.png);
+  width: 560px;
+  height: 300px;
+  background-repeat: no-repeat;
 }
 
 @media only screen and (min-device-width: 320px) and (max-device-width: 480px) {
   .logo {
-    background: url(simple-octobass.svg);
-    width: 150px;
-    height: 240px;
-    background-size: 100%;
+    background: url(simple-octobass.png);
+    width: 174px;
+    height: 250px;
+    background-repeat: no-repeat;
   }
 }
 
 .game-image {
   object-fit: cover;
-  width: 100px;
   height: 100px;
   padding: 10px;
 }
@@ -583,4 +582,5 @@ body {
   max-height: 80vh;
   max-width: 702px;
   overflow: auto;
+  padding-top: 20px;
 }

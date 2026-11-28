@@ -3,21 +3,23 @@ import { Link } from "react-router-dom";
 
 import Controller from './images/controller.png'
 import Donut from './images/donut.png'
+import Banner from "./Banner";
 
 const Home = () => (
   <div className="App">
+    <Banner />
     <div className="main-header flex-container">
       <div className="logo flex-item" />
     </div>
     <div className="flex-container game-images">
-      <Link to="/games" className="fade-in">
+      <Link to="/games" className="fade-in" title="Games">
         <img
           className="game-image flex-item"
           src={Controller}
           alt="Games"
         ></img>
       </Link>
-      <Link to="/team" className="fade-in">
+      <Link to="/team" className="fade-in" title="Team">
         <img
           className="game-image flex-item"
           src={Donut}

@@ -37,6 +37,7 @@ const bubbles: Record<PickedPerson, Bubble> = {
     links: [
       { href: "https://github.com/majicmoo", icon: "fab fa-github" },
       { href: "http://majicmoo.tumblr.com/", icon: "fab fa-tumblr" },
+      { href: "https://bsky.app/profile/majicmoo.bsky.social", icon: "fas fa-link" },
     ],
   },
   adam: {
